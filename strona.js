@@ -38,12 +38,55 @@ renderList("trainingGrid", dane.treningi, "Harmonogram treningów nie jest jeszc
 });
 byId("trainingNote").textContent = dane.uwagaTreningi;
 
+// Czytelny rozkład poszczególnych grup juniorów i seniorów — bez danych osobowych.
+const scheduleList = byId("scheduleList");
+for (const day of (dane.harmonogram || [])) {
+  const section = add(scheduleList, "div");
+  section.className = "schedule-day";
+  const dayName = add(section, "h4", day.dzien);
+  dayName.className = "schedule-day-name";
+  const sessions = add(section, "div");
+  sessions.className = "schedule-sessions";
+  for (const session of day.sesje) {
+    const row = add(sessions, "div");
+    row.className = "schedule-session";
+    const time = add(row, "strong", session.godziny);
+    time.className = "schedule-time";
+    const group = add(row, "div");
+    add(group, "strong", session.grupa);
+    add(group, "small", session.szczegoly);
+  }
+}
+
 renderList("newsGrid", dane.aktualnosci, "Brak nowych komunikatów.", (grid, item) => {
   const card = add(grid, "article");
   add(card, "small", item.data);
   add(card, "h3", [item.ikona, item.tytul].filter(Boolean).join(" "));
   add(card, "p", item.opis);
 });
+
+// Sukcesy klubu, nasze plany i zasady treningów.
+renderList("achievementList", dane.osiagniecia || [], "O naszych osiągnięciach napiszemy wkrótce.", (list, item) => {
+  const entry = add(list, "div");
+  entry.className = "achievement-item";
+  const icon = add(entry, "span", item.ikona || "🏆");
+  icon.className = "achievement-icon";
+  const body = add(entry, "div");
+  add(body, "strong", item.tytul);
+  add(body, "p", item.opis);
+});
+
+for (const item of (dane.plany || [])) {
+  const el = add(byId("plansList"), "li", item);
+}
+
+for (const [index, rule] of (dane.zasady || []).entries()) {
+  const item = add(byId("rulesList"), "li");
+  const number = add(item, "span", String(index + 1).padStart(2, "0"));
+  number.className = "rule-number";
+  add(item, "span", rule).className = "rule-text";
+}
+byId("rulesAlert").textContent = dane.ostrzezenie || "";
 
 const viewer = add(document.body, "dialog");
 viewer.setAttribute("aria-label", "Powiększenie zdjęcia");
@@ -162,7 +205,7 @@ document.querySelector(".hero-art").innerHTML = `
     <path d="M196 222V296M520 330V412" stroke="#08132b" stroke-width="12"/>
     <ellipse cx="145" cy="346" rx="33" ry="8" fill="#041441" opacity=".45"/>
   </g>
-  <path d="M-8 269 Q80 193 141 360 Q175 131 365 149" fill="none" stroke="#ceff42" stroke-width="3" stroke-dasharray="9 9"/>
+  <path d="M-8 269 Q80 193 141 360 Q175 131 365 149" fill="none" stroke="#f7c74d" stroke-width="3" stroke-dasharray="9 9"/>
   <g transform="translate(397 175) rotate(-39) skewX(-5)">
     <use href="#blade" x="-14" y="6" fill="#050b1a" stroke="#45587b" stroke-width="3"/>
     <use href="#blade" x="-8" y="3" fill="#ffc185" stroke="#e3954e" stroke-width="3"/>
@@ -171,8 +214,8 @@ document.querySelector(".hero-art").innerHTML = `
     <use href="#blade" fill="url(#dots)"/>
     <path d="M-33 94Q0 57 33 94Q21 144 34 222Q0 236 -33 222Q-21 144 -33 94Z" fill="url(#grip)" stroke="#f4ba7e" stroke-width="4"/>
     <path d="M0 85V223" stroke="#a9c1e3" stroke-width="5"/>
-    <path d="M-29 206Q0 215 29 206" stroke="#ceff42" stroke-width="7"/>
+    <path d="M-29 206Q0 215 29 206" stroke="#f7c74d" stroke-width="7"/>
   </g>
   <circle cx="193" cy="214" r="37" fill="url(#sphere)"/>
-  <path d="M80 135h22m-11 -11v22M556 96h26m-13 -13v26M450 472h18m-9 -9v18" stroke="#ceff42" stroke-width="3"/>
+  <path d="M80 135h22m-11 -11v22M556 96h26m-13 -13v26M450 472h18m-9 -9v18" stroke="#f7c74d" stroke-width="3"/>
 </svg>`;
