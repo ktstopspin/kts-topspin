@@ -1,61 +1,74 @@
-// Oficjalne informacje KTS TOPSPIN Kowale Pańskie.
-// Kolejność wpisów w aktualnościach: od najnowszego do najstarszego.
+// KTS TOPSPIN Kowale Pańskie — publiczne informacje klubowe.
+// Bez danych osobowych zawodników. Nowe zdjęcia dodajemy po uzyskaniu zgody.
 const dane = {
   oKlubie: {
-    lead: "KTS TOPSPIN Kowale Pańskie to klub tenisa stołowego, który powstał dzięki grupie zaangażowanych ludzi połączonych pasją do sportu i chęcią wspólnego działania.",
-    opis: "Wszystko zaczęło się w 2025 roku od wspólnych treningów dzieci. Z czasem pasja i sportowy zapał rosły, dlatego w 2026 roku postanowiliśmy zrobić kolejny krok i założyć klub, w którym dzieci, młodzież i dorośli mogą rozwijać swoje umiejętności, startować w zawodach i po prostu dobrze się bawić przy tenisowym stole. Stawiamy na dobrą atmosferę, systematyczny rozwój, zdrową rywalizację i radość z gry!"
+    lead: "KTS TOPSPIN Kowale Pańskie to miejsce, w którym spotykają się ludzie z pasją do tenisa stołowego!",
+    opis: "Klub stworzyła grupa zaangażowanych osób, które połączyła miłość do sportu i chęć zrobienia czegoś dobrego razem. Wszystko zaczęło się w 2025 roku od wspólnych treningów dzieci, a w 2026 roku nasza pasja przerodziła się w działalność klubu. Zapraszamy dzieci, młodzież i dorosłych — wszystkich mieszkańców Gminy Kawęczyn i okolic. Stawiamy na dobrą atmosferę, systematyczny rozwój, zdrową rywalizację i radość z gry. Chcemy współpracować z innymi organizacjami, rozwijać bazę treningową, poszerzać możliwości naszych zawodników i coraz liczniej uczestniczyć w turniejach oraz wydarzeniach sportowych. Najważniejsze? Wspólnie grać, uczyć się i kibicować sobie nawzajem!"
   },
 
   treningi: [
-    {
-      grupa: "Juniorzy",
-      termin: "Wtorek, środa i czwartek · 18:00–20:00",
-      miejsce: "Kowale Pańskie",
-      opis: "Zajęcia dla dzieci i młodzieży. Uczestnicy trenują według przydziału do grup."
-    },
-    {
-      grupa: "Seniorzy (18+)",
-      termin: "Wtorek i czwartek · 20:00–21:30",
-      miejsce: "Kowale Pańskie",
-      opis: "Spotkania dla dorosłych — doskonalenie gry, aktywność i sportowa rywalizacja."
-    }
+    { grupa: "Juniorzy", termin: "Wtorek, środa, czwartek · 18:00–20:00", miejsce: "Kowale Pańskie", opis: "Zajęcia dla dzieci i młodzieży. Każda grupa uczestniczy w treningach zgodnie ze swoim harmonogramem." },
+    { grupa: "Seniorzy (18+)", termin: "Wtorek i czwartek · 20:00–21:30", miejsce: "Kowale Pańskie", opis: "Gra, aktywność i sportowe emocje dla dorosłych — niezależnie od poziomu zaawansowania." }
   ],
-  uwagaTreningi: "Podział juniorów na grupy i indywidualne dni uczestnictwa ustala klub. W okresach świątecznych terminy mogą się zmieniać.",
+  harmonogram: [
+    { dzien: "Wtorek", sesje: [
+      { godziny: "18:00–20:00", grupa: "Juniorzy", szczegoly: "Grupy A + C" },
+      { godziny: "20:00–21:30", grupa: "Seniorzy", szczegoly: "18+" }
+    ] },
+    { dzien: "Środa", sesje: [
+      { godziny: "18:00–20:00", grupa: "Juniorzy", szczegoly: "Grupy A + B" }
+    ] },
+    { dzien: "Czwartek", sesje: [
+      { godziny: "18:00–20:00", grupa: "Juniorzy", szczegoly: "Grupy B + C" },
+      { godziny: "20:00–21:30", grupa: "Seniorzy", szczegoly: "18+" }
+    ] }
+  ],
+  uwagaTreningi: "Podział na grupy A, B i C ustala klub. W święta i podczas wydarzeń specjalnych harmonogram może się zmieniać.",
 
   aktualnosci: [
-    {
-      data: "8 GRUDNIA 2026",
-      ikona: "🏓",
-      tytul: "Mikołajkowy Turniej Tenisa Stołowego",
-      opis: "Za nami mikołajkowe spotkanie przy stołach. Dziękujemy wszystkim uczestnikom, kibicom i osobom zaangażowanym w przygotowanie wydarzenia."
-    },
-    {
-      data: "LISTOPAD 2026",
-      ikona: "🏆",
-      tytul: "Udane występy młodych tenisistów",
-      opis: "Gratulujemy młodym zawodnikom z Kowali Pańskich dobrych wyników w szkolnych zawodach tenisa stołowego. Trzymamy kciuki za kolejne starty!"
-    },
-    {
-      data: "LISTOPAD 2026",
-      ikona: "🤝",
-      tytul: "KTS TOPSPIN rozpoczyna działalność",
-      opis: "Grupa zaangażowanych miłośników tenisa stołowego połączyła siły i tak narodził się KTS TOPSPIN Kowale Pańskie! Rozwijamy treningi dzieci i młodzieży oraz zapraszamy do wspólnej gry dorosłych."
-    }
+    { data: "8 GRUDNIA 2026", ikona: "🏓", tytul: "Mikołajkowy turniej za nami!", opis: "Było mnóstwo sportowych emocji, dobrej zabawy i wspólnego kibicowania. Dziękujemy wszystkim uczestnikom oraz osobom, które pomogły w przygotowaniach!" },
+    { data: "LISTOPAD 2026", ikona: "🏆", tytul: "Młodzi zawodnicy z sukcesami", opis: "Nasza tenisowa społeczność ma za sobą udane starty w zawodach szkolnych i lokalnych. Na koncie są miejsca na podium i kolejne cenne doświadczenia." },
+    { data: "LISTOPAD 2026", ikona: "🤝", tytul: "Witamy w KTS TOPSPIN!", opis: "Zaczynaliśmy od wspólnej pasji, a dziś rozwijamy klub tenisa stołowego dla dzieci, młodzieży i dorosłych. Dołącz do nas przy stole!" }
   ],
 
-  // Zdjęcia dodamy po zatwierdzeniu materiałów do publikacji.
+  osiagniecia: [
+    { ikona: "🏆", tytul: "Miejsca na podium", opis: "Zawodnicy związani z naszym klubem zdobywali 1., 2. i 3. miejsca w zawodach tenisa stołowego." },
+    { ikona: "🥇", tytul: "Występy drużynowe", opis: "Mamy za sobą udane starty w rozgrywkach szkolnych i lokalnych, w tym drużynowe zwycięstwa i awans do kolejnych etapów." },
+    { ikona: "🚀", tytul: "Gramy dalej!", opis: "Każdy turniej to nowe doświadczenia, dobra rywalizacja i motywacja do dalszych treningów." }
+  ],
+
+  plany: [
+    "Rozwijanie grup juniorskich A, B i C oraz sekcji seniorów.",
+    "Udział w kolejnych zawodach, turniejach i rozgrywkach.",
+    "Współpraca z organizacjami, szkołami i lokalną społecznością.",
+    "Poszerzanie możliwości treningowych i wyposażenia klubu.",
+    "Tworzenie miejsca do aktywnego spędzania czasu dla mieszkańców Gminy Kawęczyn."
+  ],
+
+  zasady: [
+    "Przychodzimy punktualnie.",
+    "Przebieramy się w strój sportowy.",
+    "Nie rozpoczynamy gry. Czekamy na przydział stołu.",
+    "Rozgrzewka.",
+    "Wykonujemy instrukcje trenera.",
+    "Nie zmieniamy stołów, nie przechodzimy.",
+    "Szanujemy innych zawodników.",
+    "Dbamy o sprzęt.",
+    "Po treningu zbieramy piłeczki i odkładamy sprzęt.",
+    "Kończymy trening zgodnie z harmonogramem."
+  ],
+  ostrzezenie: "Osoby, które nie są zapisane na zajęcia, nie uczestniczą w treningu bez zezwolenia trenera.",
+
+  // Zdjęcia zawodników opublikujemy dopiero po uzyskaniu zgód.
   galeria: [],
 
-  // Adres folderu jest taki sam jak w klubowym kodzie QR.
-  dokumenty: [
-    {
-      tytul: "Regulaminy i dokumenty klubowe",
-      url: "https://drive.google.com/drive/folders/1zyCAzVaElJ6kuvPh1gTiHhAVRYGdrrlt"
-    }
-  ],
+  dokumenty: [{
+    tytul: "Regulaminy, RODO, SOM i formularze klubowe",
+    url: "https://drive.google.com/drive/folders/1zyCAzVaElJ6kuvPh1gTiHhAVRYGdrrlt"
+  }],
 
   kontakt: {
-    opis: "Zapraszamy do kontaktu w sprawie treningów i działalności klubu.",
+    opis: "Masz pytania o zajęcia albo chcesz dołączyć do naszej tenisowej społeczności? Napisz do klubu!",
     email: "kts.topspin@gmail.com",
     telefon: ""
   },
