@@ -55,7 +55,7 @@ viewer.onclick = event => {
   if (event.target === viewer) viewer.close();
 };
 
-renderList("galleryGrid", dane.galeria, "W galerii nie ma jeszcze zdjęć.", (grid, item) => {
+renderList("galleryGrid", dane.galeria, "Galeria zdjęć z treningów i turniejów pojawi się wkrótce.", (grid, item) => {
   const src = localFile(item.plik);
   if (!src) return;
   const button = add(grid, "button");
@@ -78,13 +78,26 @@ renderList("galleryGrid", dane.galeria, "W galerii nie ma jeszcze zdjęć.", (gr
 
 renderList("documentsList", dane.dokumenty, "Brak dokumentów do pobrania.", (list, item) => {
   const src = localFile(item.plik);
-  const row = add(list, src ? "a" : "div");
-  add(row, "strong", item.tytul);
-  if (src) {
-    row.href = src;
-    row.download = "";
+  let external = "";
+  if (typeof item.url === "string") {
+    try {
+      const url = new URL(item.url);
+      if (url.protocol === "https:" && url.hostname === "drive.google.com") external = url.href;
+    } catch { /* Pomiń nieprawidłowy adres. */ }
   }
-  add(row, "span", src ? "Pobierz PDF ↓" : "W przygotowaniu");
+  const link = external || src;
+  const row = add(list, link ? "a" : "div");
+  add(row, "strong", item.tytul);
+  if (link) {
+    row.href = link;
+    if (external) {
+      row.target = "_blank";
+      row.rel = "noopener noreferrer";
+    } else {
+      row.download = "";
+    }
+  }
+  add(row, "span", external ? "Otwórz folder dokumentów ↗" : src ? "Pobierz PDF ↓" : "W przygotowaniu");
 });
 
 const { opis, email, telefon } = dane.kontakt;
