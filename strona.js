@@ -151,7 +151,7 @@ if (telefon) add(byId("contactLinks"), "a", telefon).href = "tel:" + telefon.rep
 
 // Kontakty zarządu — nazwiska i numery są widoczne publicznie za zgodą klubu.
 const personsGrid = byId("contactPersonsGrid");
-for (const person of (dane.osobyKontaktowe || [])) {
+for (const person of (personsGrid?.children.length ? [] : (dane.osobyKontaktowe || []))) {
   const number = String(person.telefon || "");
   const digits = number.replace(/\D/g, "");
   const card = add(personsGrid, "article");
