@@ -149,6 +149,23 @@ if (opis || email || telefon) detail.textContent = opis;
 if (email) add(byId("contactLinks"), "a", email).href = "mailto:" + email;
 if (telefon) add(byId("contactLinks"), "a", telefon).href = "tel:" + telefon.replace(/[^+0-9]/g, "");
 
+// Kontakty zarządu — nazwiska i numery są widoczne publicznie za zgodą klubu.
+const personsGrid = byId("contactPersonsGrid");
+for (const person of (dane.osobyKontaktowe || [])) {
+  const number = String(person.telefon || "");
+  const digits = number.replace(/\D/g, "");
+  const card = add(personsGrid, "article");
+  card.className = "contact-person-card";
+  add(card, "p", person.funkcja).className = "contact-person-role";
+  add(card, "h4", person.imieNazwisko);
+  if (/^\d{9}$/.test(digits)) {
+    const link = add(card, "a", "☎ " + number);
+    link.href = "tel:+48" + digits;
+    link.className = "contact-person-phone";
+    link.setAttribute("aria-label", "Zadzwoń do: " + person.imieNazwisko + ", numer " + number);
+  }
+}
+
 const toggle = byId("menuToggle");
 const menu = byId("menu");
 function setMenu(open) {
