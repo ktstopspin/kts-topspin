@@ -31,10 +31,29 @@ const dane = {
     { data: "LISTOPAD 2026", ikona: "🤝", tytul: "Witamy w KTS TOPSPIN!", opis: "Zaczynaliśmy od wspólnej pasji, a dziś rozwijamy klub tenisa stołowego dla dzieci, młodzieży i dorosłych. Dołącz do nas przy stole!" }
   ],
 
+  // Wyniki uzyskane przez zawodników trenujących w naszej społeczności
+  // w reprezentacjach szkolnych. Bez nazwisk osób niepełnoletnich.
   osiagniecia: [
-    { ikona: "🏆", tytul: "Miejsca na podium", opis: "Zawodnicy związani z naszym klubem zdobywali 1., 2. i 3. miejsca w zawodach tenisa stołowego." },
-    { ikona: "🥇", tytul: "Występy drużynowe", opis: "Mamy za sobą udane starty w rozgrywkach szkolnych i lokalnych, w tym drużynowe zwycięstwa i awans do kolejnych etapów." },
-    { ikona: "🚀", tytul: "Gramy dalej!", opis: "Każdy turniej to nowe doświadczenia, dobra rywalizacja i motywacja do dalszych treningów." }
+    {
+      ikona: "🏆",
+      tytul: "Mistrzostwa Powiatu Tureckiego – Igrzyska Dzieci",
+      opis: "Listopad 2026, klasy IV–VI. Reprezentanci SP Kowale Pańskie wywalczyli I miejsce w rywalizacji dziewcząt i I miejsce w rywalizacji chłopców."
+    },
+    {
+      ikona: "🥇",
+      tytul: "Mistrzostwa Powiatu Tureckiego – Igrzyska Młodzieży Szkolnej",
+      opis: "Piekary, 19 listopada 2026, klasy VII–VIII. I miejsce drużyny dziewcząt i I miejsce drużyny chłopców."
+    },
+    {
+      ikona: "🏅",
+      tytul: "XVII Turniej o Puchar Starosty Kaliskiego",
+      opis: "Lisków, 27 listopada 2026. Indywidualnie: chłopcy – I, II i IV miejsce; dziewczęta – I i II miejsce. Drużynowo SP Kowale Pańskie zdobyła I miejsce."
+    },
+    {
+      ikona: "🎖️",
+      tytul: "Mistrzostwa Powiatu Tureckiego – XXVIII Licealiada",
+      opis: "27 listopada 2026. W rywalizacji drużynowej dziewcząt: I i II miejsce, a wśród chłopców: II miejsce. Trzy reprezentacje szkolne awansowały do Mistrzostw Rejonu Konińskiego."
+    }
   ],
 
   plany: [
