@@ -1,29 +1,63 @@
-// Wpisy w tablicach pojawiają się w kolejności podanej poniżej.
-// Uzupełniaj wyłącznie zatwierdzone treści. Ścieżki podawaj względem index.html.
+// Oficjalne informacje KTS TOPSPIN Kowale Pańskie.
+// Kolejność wpisów w aktualnościach: od najnowszego do najstarszego.
 const dane = {
   oKlubie: {
-    lead: "KTS TOPSPIN to klub tenisa stołowego w Kowalach Pańskich.",
-    opis: "Zapraszamy dzieci, młodzież i dorosłych do wspólnej gry przy stole."
+    lead: "KTS TOPSPIN Kowale Pańskie to klub tenisa stołowego powstały z inicjatywy mieszkańców, których połączyła wspólna pasja do sportu.",
+    opis: "Nasza historia zaczęła się od treningów dzieci organizowanych już w 2025 roku w domach i garażach. W 2026 roku postanowiliśmy zrobić kolejny krok i utworzyć klub, w którym dzieci, młodzież i dorośli rozwijają umiejętności, uczestniczą w zawodach i wspólnie spędzają czas. Stawiamy na dobrą atmosferę, systematyczny rozwój, zdrową rywalizację i radość z gry."
   },
 
   treningi: [
-    // { grupa: "", termin: "", miejsce: "", opis: "" },
+    {
+      grupa: "Juniorzy",
+      termin: "Wtorek, środa i czwartek · 18:00–20:00",
+      miejsce: "Kowale Pańskie",
+      opis: "Zajęcia dla dzieci i młodzieży. Uczestnicy trenują według przydziału do grup."
+    },
+    {
+      grupa: "Seniorzy (18+)",
+      termin: "Wtorek i czwartek · 20:00–21:30",
+      miejsce: "Kowale Pańskie",
+      opis: "Spotkania dla dorosłych — doskonalenie gry, aktywność i sportowa rywalizacja."
+    }
   ],
-  uwagaTreningi: "",
+  uwagaTreningi: "Podział juniorów na grupy i indywidualne dni uczestnictwa ustala klub. W okresach świątecznych terminy mogą się zmieniać.",
 
   aktualnosci: [
-    // { data: "", ikona: "", tytul: "", opis: "" },
+    {
+      data: "8 GRUDNIA 2026",
+      ikona: "🏓",
+      tytul: "Mikołajkowy Turniej Tenisa Stołowego",
+      opis: "Za nami mikołajkowe spotkanie przy stołach. Dziękujemy wszystkim uczestnikom, kibicom i osobom zaangażowanym w przygotowanie wydarzenia."
+    },
+    {
+      data: "LISTOPAD 2026",
+      ikona: "🏆",
+      tytul: "Udane występy młodych tenisistów",
+      opis: "Gratulujemy młodym zawodnikom z Kowali Pańskich dobrych wyników w szkolnych zawodach tenisa stołowego. Trzymamy kciuki za kolejne starty!"
+    },
+    {
+      data: "LISTOPAD 2026",
+      ikona: "🤝",
+      tytul: "KTS TOPSPIN rozpoczyna działalność",
+      opis: "Z inicjatywy mieszkańców powstał klub tenisa stołowego KTS TOPSPIN Kowale Pańskie. Rozwijamy treningi dzieci i młodzieży oraz zapraszamy do wspólnej gry dorosłych."
+    }
   ],
 
-  galeria: [
-    // { plik: "zdjecia/nazwa.jpg", opis: "Opis zdjęcia" },
-  ],
+  // Zdjęcia dodamy po zatwierdzeniu materiałów do publikacji.
+  galeria: [],
 
+  // Adres folderu jest taki sam jak w klubowym kodzie QR.
   dokumenty: [
-    // { tytul: "", plik: "dokumenty/nazwa.pdf" },
-    // Puste pole plik oznacza dokument w przygotowaniu.
+    {
+      tytul: "Regulaminy i dokumenty klubowe",
+      url: "https://drive.google.com/drive/folders/1zyCAzVaElJ6kuvPh1gTiHhAVRYGdrrlt"
+    }
   ],
 
-  kontakt: { opis: "", email: "", telefon: "" },
-  stopka: "Kowale Pańskie"
+  kontakt: {
+    opis: "Zapraszamy do kontaktu w sprawie treningów i działalności klubu.",
+    email: "kts.topspin@gmail.com",
+    telefon: ""
+  },
+  stopka: "KTS TOPSPIN · Kowale Pańskie · 2026"
 };
