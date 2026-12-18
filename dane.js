@@ -2,8 +2,8 @@
 // Kolejność wpisów w aktualnościach: od najnowszego do najstarszego.
 const dane = {
   oKlubie: {
-    lead: "KTS TOPSPIN Kowale Pańskie to klub tenisa stołowego powstały z inicjatywy mieszkańców, których połączyła wspólna pasja do sportu.",
-    opis: "Nasza historia zaczęła się od treningów dzieci organizowanych już w 2025 roku w domach i garażach. W 2026 roku postanowiliśmy zrobić kolejny krok i utworzyć klub, w którym dzieci, młodzież i dorośli rozwijają umiejętności, uczestniczą w zawodach i wspólnie spędzają czas. Stawiamy na dobrą atmosferę, systematyczny rozwój, zdrową rywalizację i radość z gry."
+    lead: "KTS TOPSPIN Kowale Pańskie to klub tenisa stołowego, który powstał dzięki grupie zaangażowanych ludzi połączonych pasją do sportu i chęcią wspólnego działania.",
+    opis: "Wszystko zaczęło się w 2025 roku od wspólnych treningów dzieci. Z czasem pasja i sportowy zapał rosły, dlatego w 2026 roku postanowiliśmy zrobić kolejny krok i założyć klub, w którym dzieci, młodzież i dorośli mogą rozwijać swoje umiejętności, startować w zawodach i po prostu dobrze się bawić przy tenisowym stole. Stawiamy na dobrą atmosferę, systematyczny rozwój, zdrową rywalizację i radość z gry!"
   },
 
   treningi: [
@@ -39,7 +39,7 @@ const dane = {
       data: "LISTOPAD 2026",
       ikona: "🤝",
       tytul: "KTS TOPSPIN rozpoczyna działalność",
-      opis: "Z inicjatywy mieszkańców powstał klub tenisa stołowego KTS TOPSPIN Kowale Pańskie. Rozwijamy treningi dzieci i młodzieży oraz zapraszamy do wspólnej gry dorosłych."
+      opis: "Grupa zaangażowanych miłośników tenisa stołowego połączyła siły i tak narodził się KTS TOPSPIN Kowale Pańskie! Rozwijamy treningi dzieci i młodzieży oraz zapraszamy do wspólnej gry dorosłych."
     }
   ],
 
