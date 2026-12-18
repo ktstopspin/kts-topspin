@@ -337,3 +337,48 @@ h2 span { color: #1252b6; }
   .schedule-session{grid-template-columns:100px 1fr;gap:8px}
   .schedule-sessions{padding-inline:13px}
 }
+
+
+/* Kontakty do zarządu KTS TOPSPIN */
+.contact-persons { margin-top: clamp(42px, 5vw, 72px); }
+.contact-persons-heading { margin-bottom: 24px; }
+.contact-persons-heading h3 {
+  color: #fff; font-size: clamp(1.7rem, 3vw, 2.4rem); letter-spacing: -.035em;
+}
+.contact-persons-grid {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px;
+}
+.contact-person-card {
+  background: #102d5a; border: 1px solid #6186bf91; border-top: 4px solid #e62b44;
+  border-radius: 17px; padding: 27px 24px;
+  min-height: 192px; box-shadow: 0 12px 26px #0002;
+}
+.contact-person-card:nth-child(2) { border-top-color: #ffce5c; }
+.contact-person-card:nth-child(3) { border-top-color: #77aafa; }
+.contact-person-role {
+  color: #f0c967 !important; margin: 0 0 13px !important;
+  font-size: .79rem !important; font-weight: 800; letter-spacing: .06em;
+  text-transform: uppercase;
+}
+.contact-person-card h4 {
+  color: #fff; margin: 0 0 20px; font-size: clamp(1.15rem, 1.65vw, 1.38rem);
+  line-height: 1.25; letter-spacing: -.03em;
+}
+.contact-person-phone {
+  display: inline-flex; align-items: center; gap: 8px; padding: 10px 15px;
+  background: #e72a41; color: #fff; border: 1px solid #ff7789;
+  border-radius: 9px; font-size: 1.04rem; line-height: 1.2;
+  font-weight: 800; font-variant-numeric: tabular-nums;
+  letter-spacing: .02em; text-decoration: none; white-space: nowrap;
+}
+.contact-person-phone:hover, .contact-person-phone:focus-visible {
+  background: #fa3b52; color: #fff;
+}
+@media (max-width: 930px) {
+  .contact-persons-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+}
+@media (max-width: 600px) {
+  .contact-persons-grid { grid-template-columns: 1fr; gap: 14px; }
+  .contact-person-card { min-height: unset; padding: 22px; }
+  .contact-person-card h4 { margin-bottom: 14px; }
+}

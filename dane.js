@@ -68,9 +68,14 @@ const dane = {
   }],
 
   kontakt: {
-    opis: "Masz pytania o zajęcia albo chcesz dołączyć do naszej tenisowej społeczności? Napisz do klubu!",
+    opis: "Masz pytania o zajęcia albo chcesz dołączyć do naszej tenisowej społeczności? Napisz do klubu lub zadzwoń do jednej z osób odpowiedzialnych za jego działalność.",
     email: "kts.topspin@gmail.com",
     telefon: ""
   },
+  osobyKontaktowe: [
+    { imieNazwisko: "Marek Majdecki", funkcja: "Prezes zarządu", telefon: "691 379 602" },
+    { imieNazwisko: "Damian Frątczak", funkcja: "Skarbnik", telefon: "723 879 005" },
+    { imieNazwisko: "Sebastian Olek", funkcja: "Koordynator ds. sportu", telefon: "692 906 618" }
+  ],
   stopka: "KTS TOPSPIN · Kowale Pańskie · 2026"
 };
