@@ -16,7 +16,7 @@
   <header class="topbar" id="poczatek">
     <div class="container topbar-inner">
       <a class="brand" href="#poczatek" aria-label="KTS TOPSPIN – strona główna">
-        <span class="brand-symbol" aria-hidden="true"><span class="ball-small"></span><span class="paddle-ping"></span></span>
+        <img class="brand-crest" src="herb-klubu.webp" alt="" width="58" height="58" />
         <span class="brand-text"><strong>TOP<span>SPIN</span></strong><small>KTS · KOWALE PAŃSKIE</small></span>
       </a>
       <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -29,11 +29,12 @@
     <section class="hero">
       <div class="container hero-grid">
         <div class="hero-content">
+          <div class="hero-crest"><img src="herb-klubu.webp" alt="Herb KTS TOPSPIN Kowale Pańskie" width="170" height="170" /></div>
           <div class="eyebrow"><span class="eyebrow-line"></span> KLUB TENISA STOŁOWEGO · KOWALE PAŃSKIE</div>
           <h1>Tu zaczyna się <em>dobry</em> mecz<span class="dot">.</span></h1>
           <p>Trening, pasja, sportowe emocje i ludzie, których łączy tenis stołowy. Dołącz do naszej klubowej społeczności.</p>
-          <div class="hero-buttons"><a class="btn btn-accent" href="#treningi">Sprawdź treningi <span>↗</span></a><a class="btn btn-outline" href="#klub">Poznaj klub</a></div>
-          <div class="hero-note"><span class="online-dot"></span> Dla dzieci, młodzieży i dorosłych</div>
+          <div class="hero-buttons"><a class="btn btn-accent" href="#treningi">Sprawdź treningi <span>↗</span></a><a class="btn btn-outline" href="#kontakt">Dołącz do nas <span aria-hidden="true">↗</span></a></div>
+          <div class="hero-note"><span class="online-dot"></span> Dla mieszkańców Gminy Kawęczyn i okolic</div>
         </div>
         <div class="hero-art" aria-label="Grafika przedstawiająca stół tenisowy, rakietkę i piłeczkę" role="img">
           <div class="hero-art-grid"></div>
@@ -45,7 +46,7 @@
           <div class="hero-art-caption">SPORT. PASJA. DRUŻYNA.</div>
         </div>
       </div>
-      <div class="hero-bottom container"><span>01 / 06</span><span class="line"></span><span>KTS TOPSPIN · 2026</span></div>
+      <div class="hero-bottom container"><span>KTS TOPSPIN</span><span class="line"></span><span>KTS TOPSPIN · 2026</span></div>
     </section>
 
     <section class="section about" id="klub">
@@ -56,19 +57,45 @@
     </section>
 
     <section class="section trainings" id="treningi">
-      <div class="container"><div class="section-heading"><div><div class="section-tag">/ TRENUJ Z NAMI</div><h2>Treningi dla <span>każdego.</span></h2></div><p>Sprawdź grupę, która najlepiej do Ciebie pasuje.</p></div><div class="training-grid" id="trainingGrid"></div><div class="small-info" id="trainingNote"></div></div>
+      <div class="container"><div class="section-heading"><div><div class="section-tag">/ TRENUJ Z NAMI</div><h2>Treningi dla <span>każdego.</span></h2></div><p>Sprawdź grupę, która najlepiej do Ciebie pasuje.</p></div><div class="training-grid" id="trainingGrid"></div><h3 class="subheading">Harmonogram tygodniowy</h3><div class="schedule-list" id="scheduleList"></div><div class="small-info" id="trainingNote"></div></div>
     </section>
 
     <section class="section news" id="aktualnosci">
       <div class="container"><div class="section-heading"><div><div class="section-tag">/ CO U NAS SŁYCHAĆ</div><h2>Klubowe <span>aktualności.</span></h2></div><p>Wydarzenia, wyniki i to, czym żyje nasz klub.</p></div><div class="news-grid" id="newsGrid"></div></div>
     </section>
 
+
+    <section class="section club-highlights" id="osiagniecia">
+      <div class="container">
+        <div class="section-heading"><div><div class="section-tag">/ RAZEM SIĘ ROZWIJAMY</div><h2>Nasze <span>osiągnięcia i plany.</span></h2></div><p>Małe i duże sukcesy budują naszą sportową społeczność.</p></div>
+        <div class="highlights-grid">
+          <div class="highlight-panel">
+            <h3><span aria-hidden="true">🏆</span> Nasze osiągnięcia</h3>
+            <div class="achievement-list" id="achievementList"></div>
+          </div>
+          <div class="highlight-panel">
+            <h3><span aria-hidden="true">🎯</span> Nasze plany</h3>
+            <ul class="plans-list" id="plansList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <section class="section gallery" id="galeria">
       <div class="container"><div class="section-heading"><div><div class="section-tag">/ KLUB W OBIEKTYWIE</div><h2>Nasze <span>chwile.</span></h2></div><p>Zdjęcia z treningów, zawodów i wspólnych wydarzeń.</p></div><div class="gallery-grid" id="galleryGrid"></div><p class="gallery-info" id="galleryNote"></p></div>
     </section>
 
+
+    <section class="section rules" id="zasady">
+      <div class="container">
+        <div class="section-heading"><div><div class="section-tag">/ ZASADY NA NASZYCH TRENINGACH</div><h2>10 przykazań <span>trenera.</span></h2></div><p>Gramy fair, szanujemy siebie nawzajem i dbamy o nasz klub.</p></div>
+        <ol class="rules-list" id="rulesList"></ol>
+        <p class="rules-alert" id="rulesAlert"></p>
+      </div>
+    </section>
+
     <section class="section downloads" id="dokumenty">
-      <div class="container downloads-grid"><div><div class="section-tag">/ DO POBRANIA</div><h2>Ważne <span>dokumenty.</span></h2><p>Regulaminy, formularze i inne informacje dla zawodników oraz rodziców.</p></div><div class="document-list" id="documentsList"></div></div>
+      <div class="container downloads-grid"><div><div class="section-tag">/ DO POBRANIA</div><h2>Ważne <span>dokumenty.</span></h2><p>Regulaminy, RODO, Standardy Ochrony Małoletnich i formularze znajdziesz w naszym folderze na Dysku Google.</p></div><div class="document-list" id="documentsList"></div></div>
     </section>
 
     <section class="contact" id="kontakt"><div class="container contact-grid"><div><div class="section-tag light">/ BĄDŹMY W KONTAKCIE</div><h2>Do zobaczenia <em>przy stole.</em></h2><p>Masz pytania o treningi lub działalność klubu? Skontaktuj się z KTS TOPSPIN Kowale Pańskie.</p></div><div class="contact-card"><span class="contact-ball">●</span><h3>KTS TOPSPIN</h3><div>Kowale Pańskie</div><p id="contactDetail">Dane kontaktowe udostępnimy wkrótce.</p><div class="contact-links" id="contactLinks"></div></div></div></section>
