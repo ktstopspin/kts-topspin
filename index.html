@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1730" />
+  <meta name="description" content="KTS TOPSPIN Kowale Pańskie – treningi tenisa stołowego dla dzieci, młodzieży i dorosłych. Aktualności, galeria, regulaminy i kontakt." />
+  <title>KTS TOPSPIN | Kowale Pańskie</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <script defer src="dane.js"></script>
+  <script defer src="strona.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#tresc">Przejdź do treści</a>
+  <header class="topbar" id="poczatek">
+    <div class="container topbar-inner">
+      <a class="brand" href="#poczatek" aria-label="KTS TOPSPIN – strona główna">
+        <span class="brand-symbol" aria-hidden="true"><span class="ball-small"></span><span class="paddle-ping"></span></span>
+        <span class="brand-text"><strong>TOP<span>SPIN</span></strong><small>KTS · KOWALE PAŃSKIE</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Otwórz menu" aria-controls="menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="menu" id="menu" aria-label="Menu główne">
+        <a href="#klub">O klubie</a><a href="#treningi">Treningi</a><a href="#aktualnosci">Aktualności</a><a href="#galeria">Galeria</a><a href="#dokumenty">Dokumenty</a><a class="nav-contact" href="#kontakt">Kontakt <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="tresc">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span> KLUB TENISA STOŁOWEGO · KOWALE PAŃSKIE</div>
+          <h1>Tu zaczyna się <em>dobry</em> mecz<span class="dot">.</span></h1>
+          <p>Trening, pasja, sportowe emocje i ludzie, których łączy tenis stołowy. Dołącz do naszej klubowej społeczności.</p>
+          <div class="hero-buttons"><a class="btn btn-accent" href="#treningi">Sprawdź treningi <span>↗</span></a><a class="btn btn-outline" href="#klub">Poznaj klub</a></div>
+          <div class="hero-note"><span class="online-dot"></span> Dla dzieci, młodzieży i dorosłych</div>
+        </div>
+        <div class="hero-art" aria-label="Grafika przedstawiająca stół tenisowy, rakietkę i piłeczkę" role="img">
+          <div class="hero-art-grid"></div>
+          <div class="hero-ring ring-one"></div><div class="hero-ring ring-two"></div>
+          <div class="table-plane"><div class="table-center-line"></div><div class="net"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+          <div class="hero-racket"><div class="racket-face"></div><div class="racket-handle"></div></div>
+          <div class="hero-ball"></div>
+          <span class="art-label">LET'S PLAY <span aria-hidden="true">✦</span></span>
+          <div class="hero-art-caption">SPORT. PASJA. DRUŻYNA.</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>01 / 06</span><span class="line"></span><span>KTS TOPSPIN · 2026</span></div>
+    </section>
+
+    <section class="section about" id="klub">
+      <div class="container about-grid">
+        <div><div class="section-tag">/ O NAS</div><h2>Więcej niż <span>tenis stołowy.</span></h2></div>
+        <div class="about-right"><p class="lead" id="oKlubieLead"></p><p id="oKlubieOpis"></p><div class="about-chips"><span>🏓 Wspólne treningi</span><span>🏆 Turnieje</span><span>🤝 Dobra atmosfera</span></div></div>
+      </div>
+    </section>
+
+    <section class="section trainings" id="treningi">
+      <div class="container"><div class="section-heading"><div><div class="section-tag">/ TRENUJ Z NAMI</div><h2>Treningi dla <span>każdego.</span></h2></div><p>Sprawdź grupę, która najlepiej do Ciebie pasuje.</p></div><div class="training-grid" id="trainingGrid"></div><div class="small-info" id="trainingNote"></div></div>
+    </section>
+
+    <section class="section news" id="aktualnosci">
+      <div class="container"><div class="section-heading"><div><div class="section-tag">/ CO U NAS SŁYCHAĆ</div><h2>Klubowe <span>aktualności.</span></h2></div><p>Wydarzenia, wyniki i to, czym żyje nasz klub.</p></div><div class="news-grid" id="newsGrid"></div></div>
+    </section>
+
+    <section class="section gallery" id="galeria">
+      <div class="container"><div class="section-heading"><div><div class="section-tag">/ KLUB W OBIEKTYWIE</div><h2>Nasze <span>chwile.</span></h2></div><p>Zdjęcia z treningów, zawodów i wspólnych wydarzeń.</p></div><div class="gallery-grid" id="galleryGrid"></div><p class="gallery-info" id="galleryNote"></p></div>
+    </section>
+
+    <section class="section downloads" id="dokumenty">
+      <div class="container downloads-grid"><div><div class="section-tag">/ DO POBRANIA</div><h2>Ważne <span>dokumenty.</span></h2><p>Regulaminy, formularze i inne informacje dla zawodników oraz rodziców.</p></div><div class="document-list" id="documentsList"></div></div>
+    </section>
+
+    <section class="contact" id="kontakt"><div class="container contact-grid"><div><div class="section-tag light">/ BĄDŹMY W KONTAKCIE</div><h2>Do zobaczenia <em>przy stole.</em></h2><p>Masz pytania o treningi lub działalność klubu? Skontaktuj się z KTS TOPSPIN Kowale Pańskie.</p></div><div class="contact-card"><span class="contact-ball">●</span><h3>KTS TOPSPIN</h3><div>Kowale Pańskie</div><p id="contactDetail">Dane kontaktowe udostępnimy wkrótce.</p><div class="contact-links" id="contactLinks"></div></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><a href="#poczatek" class="footer-logo">KTS <strong>TOPSPIN</strong></a><span id="footerDetails"></span><a href="#poczatek">Wróć na górę ↑</a></div></footer>
+</body>
+</html>
